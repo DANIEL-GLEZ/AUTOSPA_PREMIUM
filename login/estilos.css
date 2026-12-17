@@ -1,0 +1,414 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7f9;
+}
+
+/* INICIO INDEX */
+.caja_login {
+  width: 360px;
+  margin: 80px auto;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 30px;
+  text-align: center;
+}
+
+.caja_login h2 {
+  color: #1b365d;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.caja_login p {
+  color: #0099cc;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.caja_login label {
+  display: block;
+  text-align: left;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 6px;
+}
+
+.caja_login input {
+  width: 100%;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  outline: none;
+}
+
+.btn_entrar {
+  width: 100%;
+  background-color: #1b365d;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 11px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.link_volver {
+  display: inline-block;
+  color: #0099cc;
+  text-decoration: none;
+  font-size: 15px;
+}
+/* FIN INDEX */
+
+/* INICIO CABECERA */
+.barra_admin {
+  width: 100%;
+  background-color: #1b365d;
+  color: #ffffff;
+  padding: 15px 30px;
+}
+
+.logo_admin {
+  display: inline-block;
+  width: 25%;
+  vertical-align: middle;
+  text-align: left;
+}
+
+.logo_admin img {
+  width: 150px;
+  height: auto;
+}
+
+.titulo_barra {
+  display: inline-block;
+  width: 50%;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.titulo_barra h2 {
+  font-size: 22px;
+  color: #ffffff;
+}
+
+.salir_admin {
+  display: inline-block;
+  width: 25%;
+  vertical-align: middle;
+  text-align: right;
+}
+
+.btn_salir {
+  display: inline-block;
+  background-color: #0099cc;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.contenido_admin {
+  width: 85%;
+  margin: 30px auto;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 25px;
+}
+
+/* Banner de bienvenida */
+.banner_bienvenida {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #1b365d, #0077a3);
+  color: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.banner_bienvenida h2 {
+  margin: 0 0 5px 0;
+  font-size: 22px;
+}
+
+.banner_bienvenida p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.badge_estado {
+  background: rgba(46, 204, 113, 0.2);
+  color: #2ecc71;
+  border: 1px solid #2ecc71;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Tarjetas del Dashboard */
+.dashboard_grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.kpi_card {
+  flex: 1;
+  min-width: 220px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-top: 4px solid #0099cc;
+}
+
+.kpi_card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+.borde_azul { border-top-color: #0099cc; }
+.borde_verde { border-top-color: #2ecc71; }
+.borde_oscuro { border-top-color: #1b365d; }
+
+.kpi_icono {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.kpi_card h3 {
+  margin: 0;
+  font-size: 15px;
+  color: #555;
+  font-weight: 600;
+}
+
+.kpi_numero {
+  font-size: 40px;
+  font-weight: 700;
+  color: #1b365d;
+  margin: 10px 0;
+}
+
+.kpi_texto, .kpi_sub {
+  font-size: 13px;
+  color: #7f8c8d;
+  display: block;
+  margin: 12px 0 18px 0;
+}
+
+.kpi_link {
+  color: #0099cc;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.kpi_link:hover {
+  text-decoration: underline;
+}
+
+.btn_azul_admin {
+  display: inline-block;
+  background-color: #0099cc;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn_azul_admin:hover {
+  background-color: #0077a3;
+  transform: translateY(-2px);
+}
+
+.barra_clima {
+  background: linear-gradient(90deg, #0099cc, #006699);
+  color: #ffffff;
+  text-align: center;
+  padding: 12px 20px;
+  font-size: 14px;
+  border-radius: 8px;
+  margin: 15px auto;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 153, 204, 0.2);
+}
+
+/* FIN PRINCIPAL */
+
+.menu_admin {
+  width: 100%;
+  background-color: #333333;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.menu_admin a {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 8px 20px;
+  margin: 0 5px;
+  border-left: 1px solid #666666;
+  border-right: 1px solid #666666;
+}
+/* FIN CABECERA */
+
+.titulo_admin {
+  color: #1b365d;
+  font-size: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* INICIO AGREGAR_SOLICITUD */
+.form_admin {
+  width: 65%;
+  margin: 0 auto;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+}
+
+.form_admin label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: #1b365d;
+  margin-bottom: 5px;
+}
+
+.form_admin input,
+.form_admin select {
+  width: 100%;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  padding: 9px;
+  margin-bottom: 14px;
+  font-size: 14px;
+  outline: none;
+}
+
+.btn_guardar {
+  width: 100%;
+  background-color: #0099cc;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 12px;
+  font-size: 15px;
+  cursor: pointer;
+}
+/* FIN AGREGAR_SOLICITUD */
+
+/* INICIO VER_SOLICITUDES */
+.tabla_admin {
+  width: 100%;
+  font-size: 13px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  border-collapse: collapse;
+}
+
+.tabla_admin th {
+  background-color: #1b365d;
+  color: #ffffff;
+  padding: 10px 6px;
+  border: 1px solid #cccccc;
+  text-align: center;
+}
+
+.tabla_admin td {
+  padding: 8px 6px;
+  border: 1px solid #cccccc;
+  color: #333333;
+  text-align: center;
+}
+
+.foto_recibo {
+  width: 65px;
+  height: auto;
+  border-radius: 4px;
+}
+
+.btn_eliminar {
+  display: inline-block;
+  background-color: #cc0000;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.barra_superior_tabla {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.buscador_tabla {
+  padding: 10px 15px;
+  width: 280px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.buscador_tabla:focus {
+  border-color: #0099cc;
+}
+
+.select_estado {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.estado_pendiente {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.estado_proceso {
+  background-color: #cce5ff;
+  color: #004085;
+}
+
+.estado_listo {
+  background-color: #d4edda;
+  color: #155724;
+}
+/* FINAL VER_SOLICITUDES */
