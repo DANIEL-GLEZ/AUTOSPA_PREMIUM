@@ -45,3 +45,15 @@ Aplicación web full-stack desarrollada para la gestión integral de un autolava
 5. Abre tu navegador y entra a:
    * **Sitio público:** `http://localhost/autospa-premium/`
    * **Panel admin:** `http://localhost/autospa-premium/login/`
+
+---
+
+## 📸 Capturas de Pantalla
+
+### Portal Público y Clima en Tiempo Real
+<img width="1833" height="753" alt="principal" src="https://github.com/user-attachments/assets/2124c766-b49e-4bb8-8fc1-2bff6a749566" />
+
+### Panel Administrativo (Dashboard)
+<img width="1820" height="897" alt="iniciopágina" src="https://github.com/user-attachments/assets/8c426dc6-59a7-4dc9-8653-ac98ecc6607a" />
+### Gestión de Solicitudes (Buscador y Estados)
+<img width="1837" height="717" alt="ver_solicitudes" src="https://github.com/user-attachments/assets/6bb19274-7d8f-4af5-bfef-a06f34b3cef7" />
