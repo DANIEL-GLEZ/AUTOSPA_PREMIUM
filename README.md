@@ -55,5 +55,6 @@ Aplicación web full-stack desarrollada para la gestión integral de un autolava
 
 ### Panel Administrativo (Dashboard)
 <img width="1820" height="897" alt="iniciopágina" src="https://github.com/user-attachments/assets/8c426dc6-59a7-4dc9-8653-ac98ecc6607a" />
+
 ### Gestión de Solicitudes (Buscador y Estados)
 <img width="1837" height="717" alt="ver_solicitudes" src="https://github.com/user-attachments/assets/6bb19274-7d8f-4af5-bfef-a06f34b3cef7" />
